@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Congress Seat Map
 
 An interactive infographic of the U.S. House and Senate, built with React + TypeScript (Vite).
@@ -57,3 +58,7 @@ whenever membership changes (resignations, special elections, party switches).
   or a slightly off seat count. Modern Congresses are exact.
 - Portraits are loaded at runtime from `unitedstates.github.io` (and Wikipedia for older members),
   so the site needs internet access to show photos.
+=======
+# congressional-almanac
+An interactive infographic of the U.S. House and Senate, built with React + TypeScript (Vite).
+>>>>>>> f11a558b0fb92f63f2dac567346f3b760c26f982
